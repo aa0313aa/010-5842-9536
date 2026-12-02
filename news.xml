@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-02-news-웰라이프타임즈-민생경제기획-오래-사는-시대-생활비는-충분한가-6부작-유스연합.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>웰라이프타임즈 민생·경제기획 「오래 사는 시대, 생활비는 충분한가」 6부작 ② - 유스연합</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-02-news-기아-중국서-가짜-리콜-문자피싱-사기와-전쟁-선포소비자-보호-총력전-더구루.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>기아 중국서 가짜 리콜 문자·피싱 사기와 '전쟁 선포'…소비자 보호 총력전 - 더구루</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-02-news-스테이블코인-결제-확대-기대ai-에이전트-소액결제도-겨냥-토큰포스트.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>스테이블코인 결제 확대 기대…AI 에이전트 소액결제도 겨냥 - 토큰포스트</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-01-news-내년-경제정책방향-민생안정성장동력-확충글로벌-경쟁력-강화에-초점-마켓인.html</loc>
     <news:news>
       <news:publication>
@@ -42,39 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>[지출의 기술] 신용카드는 왜 40년째 같은 크기일까 - DFT 대한금융신문</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-11-30-news-생활비-부담-덜고-농가-살림-보태고-청주시-체감형-민생정책-추진-서울뉴스통신.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>생활비 부담 덜고 농가 살림 보태고… 청주시, 체감형 민생정책 추진 - 서울뉴스통신</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-11-30-news-진짜보다-더-진짜-같은-ai-쇼핑-사기7대-사기-유형과-5대-예방수칙-지티티코리아.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>진짜보다 더 진짜 같은 AI 쇼핑 사기...7대 사기 유형과 5대 예방수칙 - 지티티코리아</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-11-30-news-문화상품권휴대폰소액결제-구매현금화-관심-증가상품권구매com-다양한-모바일-상품권-서비스-제공-유스연합.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>문화상품권휴대폰소액결제 구매·현금화 관심 증가…상품권구매.com, 다양한 모바일 상품권 서비스 제공 - 유스연합</news:title>
     </news:news>
   </url>
 </urlset>
