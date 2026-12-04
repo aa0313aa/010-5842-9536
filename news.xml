@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-04-news-웰라이프타임즈-민생경제기획-오래-사는-시대-생활비는-충분한가-6부작-패트론타임스.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>웰라이프타임즈 민생·경제기획 「오래 사는 시대, 생활비는 충분한가」 6부작 ④ - 패트론타임스</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-04-news-안전결제-전면-도입-후-사기-96-줄인-번개장터공정위원장-표창-지디넷코리아.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>안전결제 전면 도입 후 사기 96% 줄인 번개장터…공정위원장 표창 - 지디넷코리아</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-04-news-소액결제현금화-알아본다면휴대폰-결제-구조와-위험성-확인-필요-httpswwwdidimkoreanet.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>소액결제현금화 알아본다면…휴대폰 결제 구조와 위험성 확인 필요 - https://www.didimkorea.net/</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-03-news-2027예산안-분석-민생을-향해청년소상공인취약계층-지원-한스경제.html</loc>
     <news:news>
       <news:publication>
@@ -31,39 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>휴대폰 소액결제 원리와 차단…안전하게 관리하는 기준 - 스페셜타임스</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-02-news-웰라이프타임즈-민생경제기획-오래-사는-시대-생활비는-충분한가-6부작-유스연합.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>웰라이프타임즈 민생·경제기획 「오래 사는 시대, 생활비는 충분한가」 6부작 ② - 유스연합</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-02-news-기아-중국서-가짜-리콜-문자피싱-사기와-전쟁-선포소비자-보호-총력전-더구루.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>기아 중국서 가짜 리콜 문자·피싱 사기와 '전쟁 선포'…소비자 보호 총력전 - 더구루</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-02-news-스테이블코인-결제-확대-기대ai-에이전트-소액결제도-겨냥-토큰포스트.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>스테이블코인 결제 확대 기대…AI 에이전트 소액결제도 겨냥 - 토큰포스트</news:title>
     </news:news>
   </url>
 </urlset>
