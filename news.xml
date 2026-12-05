@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-05-news-825조-내년-예산-대해부-국회-증액-103조-절반이-민생물가로노인일자리서민금융에-집중-대한경제.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>[825조 내년 예산 대해부] ② 국회 증액 10.3조, 절반이 '민생ㆍ물가'로…노인일자리ㆍ서민금융에 집중 - 대한경제</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-05-news-50억-대출사기-총책-나는-일부만-관여했다-주장-로톡.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>50억 대출사기 총책, '나는 일부만 관여했다' 주장 - 로톡</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-05-news-휴대폰-소액결제-현금화를-해-주고-수수료를-받았는데-처벌되나요-로톡.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>휴대폰 소액결제 현금화를 해 주고 수수료를 받았는데 처벌되나요 - 로톡</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-04-news-웰라이프타임즈-민생경제기획-오래-사는-시대-생활비는-충분한가-6부작-패트론타임스.html</loc>
     <news:news>
       <news:publication>
@@ -31,39 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>소액결제현금화 알아본다면…휴대폰 결제 구조와 위험성 확인 필요 - https://www.didimkorea.net/</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-03-news-2027예산안-분석-민생을-향해청년소상공인취약계층-지원-한스경제.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>[2027예산안 분석⓵] '민생'을 향해...청년·소상공인·취약계층 지원 - 한스경제</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-03-news-서류-한-장으로-1억-전세대출-사기의-끝은-실형-로톡.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>서류 한 장으로 1억, 전세대출 사기의 끝은 실형 - 로톡</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-03-news-휴대폰-소액결제-원리와-차단안전하게-관리하는-기준-스페셜타임스.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>휴대폰 소액결제 원리와 차단…안전하게 관리하는 기준 - 스페셜타임스</news:title>
     </news:news>
   </url>
 </urlset>
