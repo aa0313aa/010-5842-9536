@@ -1,6 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-06-news-생활비-부담-덜고-농가-살림-보태고청주시-체감형-민생정책-가동-굿모닝충청.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>"생활비 부담 덜고 농가 살림 보태고"…청주시 체감형 민생정책 가동 - 굿모닝충청</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-06-news-번개장터-안전결제-도입으로-사기-96-줄여공정위원장-표창-이데일리.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>번개장터, 안전결제 도입으로 사기 96% 줄여…공정위원장 표창 - 이데일리</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-06-news-잠금-풀어-달라-아이폰-맡겼는데직원이-588만원-소액결제-판결문-속의-세상-한국경제.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>"잠금 풀어 달라" 아이폰 맡겼는데…직원이 588만원 소액결제 [판결문 속의 세상] - 한국경제</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-06-news-신용카드-현금인출-구조와-이용-방법어떤-조건과-수수료가-적용되나-스페셜타임스.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>신용카드 현금인출 구조와 이용 방법…어떤 조건과 수수료가 적용되나 - 스페셜타임스</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-05-news-825조-내년-예산-대해부-국회-증액-103조-절반이-민생물가로노인일자리서민금융에-집중-대한경제.html</loc>
     <news:news>
       <news:publication>
@@ -31,39 +75,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>휴대폰 소액결제 현금화를 해 주고 수수료를 받았는데 처벌되나요 - 로톡</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-04-news-웰라이프타임즈-민생경제기획-오래-사는-시대-생활비는-충분한가-6부작-패트론타임스.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>웰라이프타임즈 민생·경제기획 「오래 사는 시대, 생활비는 충분한가」 6부작 ④ - 패트론타임스</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-04-news-안전결제-전면-도입-후-사기-96-줄인-번개장터공정위원장-표창-지디넷코리아.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>안전결제 전면 도입 후 사기 96% 줄인 번개장터…공정위원장 표창 - 지디넷코리아</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-04-news-소액결제현금화-알아본다면휴대폰-결제-구조와-위험성-확인-필요-httpswwwdidimkoreanet.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>소액결제현금화 알아본다면…휴대폰 결제 구조와 위험성 확인 필요 - https://www.didimkorea.net/</news:title>
     </news:news>
   </url>
 </urlset>
