@@ -1,6 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-07-news-이재명-대통령-민생-행보-결실내년-지역화폐-376조명절-할인지원-3배-대폭-확대-뉴스엔뷰.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>이재명 대통령 '민생 행보' 결실…내년 지역화폐 37.6조·명절 할인지원 3배 대폭 확대 - 뉴스엔뷰</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-07-news-3억대-대출사기-당한-지적장애-모자피해-구제-막막-남도일보.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>3억대 대출사기 당한 지적장애 모자…피해 구제 ‘막막’ - 남도일보</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-06-news-생활비-부담-덜고-농가-살림-보태고청주시-체감형-민생정책-가동-굿모닝충청.html</loc>
     <news:news>
       <news:publication>
@@ -42,39 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>신용카드 현금인출 구조와 이용 방법…어떤 조건과 수수료가 적용되나 - 스페셜타임스</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-05-news-825조-내년-예산-대해부-국회-증액-103조-절반이-민생물가로노인일자리서민금융에-집중-대한경제.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>[825조 내년 예산 대해부] ② 국회 증액 10.3조, 절반이 '민생ㆍ물가'로…노인일자리ㆍ서민금융에 집중 - 대한경제</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-05-news-50억-대출사기-총책-나는-일부만-관여했다-주장-로톡.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>50억 대출사기 총책, '나는 일부만 관여했다' 주장 - 로톡</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-05-news-휴대폰-소액결제-현금화를-해-주고-수수료를-받았는데-처벌되나요-로톡.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>휴대폰 소액결제 현금화를 해 주고 수수료를 받았는데 처벌되나요 - 로톡</news:title>
     </news:news>
   </url>
 </urlset>
