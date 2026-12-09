@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://pay24.store/blog/2026-12-09-news-수원시-생활비-절감-34개-사업-본격화시민-체감형-민생도시-구현-더페어.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>수원시, ‘생활비 절감’ 34개 사업 본격화…시민 체감형 민생도시 구현 - 더페어</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-09-news-오피스텔상가-174채-사들여-155억원대-전세사기-일당-징역형-충청메트로.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>오피스텔·상가 174채 사들여 155억원대 전세사기… 일당 징역형 - 충청메트로</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://pay24.store/blog/2026-12-09-news-게임-소액결제-등으로-진-빚-갚으려고대전-강도살인-지성오-범행-3일-전-강도-살해-검색했다-경향신문.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>오렌지Pay 뉴스</news:name>
+        <news:language>ko</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>“게임 소액결제 등으로 진 빚 갚으려고”···‘대전 강도살인’ 지성오, 범행 3일 전 ‘강도 살해’ 검색했다 - 경향신문</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://pay24.store/blog/2026-12-08-news-수원-교통교육의료비-줄여-생활안정-민생도시로-서울일보.html</loc>
     <news:news>
       <news:publication>
@@ -31,28 +64,6 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>‘대전 강도살인’ 지성오, “게임 소액결제 등으로 진 빚 갚으려 범행” - 경향신문</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-07-news-이재명-대통령-민생-행보-결실내년-지역화폐-376조명절-할인지원-3배-대폭-확대-뉴스엔뷰.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>이재명 대통령 '민생 행보' 결실…내년 지역화폐 37.6조·명절 할인지원 3배 대폭 확대 - 뉴스엔뷰</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://pay24.store/blog/2026-12-07-news-3억대-대출사기-당한-지적장애-모자피해-구제-막막-남도일보.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>오렌지Pay 뉴스</news:name>
-        <news:language>ko</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>3억대 대출사기 당한 지적장애 모자…피해 구제 ‘막막’ - 남도일보</news:title>
     </news:news>
   </url>
 </urlset>
